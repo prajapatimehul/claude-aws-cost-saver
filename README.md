@@ -8,6 +8,8 @@
 
 Find what's wasting money in your AWS account.
 
+Built by [EagerMinds](https://www.eagerminds.in), an AI engineering studio in Ahmedabad, India, founded by Mehul Prajapati. How it works and why it is read-only: [How We Find AWS Cost Savings with Claude Code](https://www.eagerminds.in/blog/cut-aws-costs-claude-code-plugin).
+
 ```
 You: "Scan my AWS for cost savings"
 Claude: Found 8 issues. Potential savings: $340/month
